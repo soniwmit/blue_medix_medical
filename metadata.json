@@ -1,0 +1,6 @@
+{
+  "name": "Blue Medix Medical Store",
+  "description": "Blue Medix Medical Store in Marufganj, Patna. Genuine medicines, healthcare products, surgical supplies, baby care, and WhatsApp medicine ordering with quick delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,200 @@
+[
+  {
+    "id": "med-001",
+    "medicineName": "Paracetamol 650mg (Dolo 650)",
+    "brand": "Micro Labs",
+    "category": "Fever & Pain Relief",
+    "mrp": 34.00,
+    "availableQuantity": 180,
+    "expiry": "11/2027",
+    "status": "Available",
+    "description": "Used for relieving fever and mild to moderate pain (headache, body ache)."
+  },
+  {
+    "id": "med-002",
+    "medicineName": "Augmentin 625 Duo Tablet",
+    "brand": "GSK (GlaxoSmithKline)",
+    "category": "Antibiotics",
+    "mrp": 215.50,
+    "availableQuantity": 65,
+    "expiry": "09/2026",
+    "status": "Available",
+    "description": "Amoxicillin and Potassium Clavulanate for bacterial respiratory and skin infections (Doctor Prescription Required)."
+  },
+  {
+    "id": "med-003",
+    "medicineName": "Pan 40 Tablet (Pantoprazole)",
+    "brand": "Alkem Laboratories",
+    "category": "Antacid & Gastric",
+    "mrp": 165.00,
+    "availableQuantity": 120,
+    "expiry": "04/2027",
+    "status": "Available",
+    "description": "Proton pump inhibitor for acidity, GERD, and stomach heartburn relief."
+  },
+  {
+    "id": "med-004",
+    "medicineName": "Azithral 500mg Tablet",
+    "brand": "Alembic Pharma",
+    "category": "Antibiotics",
+    "mrp": 132.00,
+    "availableQuantity": 42,
+    "expiry": "08/2026",
+    "status": "Available",
+    "description": "Broad spectrum antibiotic for throat, chest, and nasal infections."
+  },
+  {
+    "id": "med-005",
+    "medicineName": "Telma 40mg (Telmisartan)",
+    "brand": "Glenmark",
+    "category": "Cardiac & Blood Pressure",
+    "mrp": 235.00,
+    "availableQuantity": 14,
+    "expiry": "03/2027",
+    "status": "Limited Stock",
+    "description": "Prescription medication for controlling high blood pressure and hypertension."
+  },
+  {
+    "id": "med-006",
+    "medicineName": "Glycomet GP 1 Tablet",
+    "brand": "USV Ltd",
+    "category": "Diabetes Care",
+    "mrp": 128.00,
+    "availableQuantity": 85,
+    "expiry": "12/2026",
+    "status": "Available",
+    "description": "Metformin + Glimepiride formulation for effective blood sugar regulation."
+  },
+  {
+    "id": "med-007",
+    "medicineName": "Montair LC Tablet",
+    "brand": "Cipla",
+    "category": "Allergy & Respiratory",
+    "mrp": 220.00,
+    "availableQuantity": 90,
+    "expiry": "07/2027",
+    "status": "Available",
+    "description": "Montelukast and Levocetirizine for allergic rhinitis, sneezing, and runny nose."
+  },
+  {
+    "id": "med-008",
+    "medicineName": "Becosules Z Capsules",
+    "brand": "Pfizer",
+    "category": "Supplements & Vitamins",
+    "mrp": 55.00,
+    "availableQuantity": 200,
+    "expiry": "01/2028",
+    "status": "Available",
+    "description": "B-complex vitamins with Vitamin C and Zinc for energy and immune defense."
+  },
+  {
+    "id": "med-009",
+    "medicineName": "Volini Pain Relief Gel 50g",
+    "brand": "Sun Pharma",
+    "category": "Pain Relief & Sprays",
+    "mrp": 155.00,
+    "availableQuantity": 50,
+    "expiry": "10/2027",
+    "status": "Available",
+    "description": "Fast-acting topical analgesic gel for joint, back, and muscle sprains."
+  },
+  {
+    "id": "med-010",
+    "medicineName": "Omron Digital BP Monitor (HEM 7120)",
+    "brand": "Omron Healthcare",
+    "category": "Medical Equipment",
+    "mrp": 2250.00,
+    "availableQuantity": 8,
+    "expiry": "N/A (Warranty)",
+    "status": "Limited Stock",
+    "description": "Automatic upper arm blood pressure measurement device with Intellisense technology."
+  },
+  {
+    "id": "med-011",
+    "medicineName": "Accu-Chek Active 50 Test Strips",
+    "brand": "Roche Diabetes Care",
+    "category": "Diabetes Care",
+    "mrp": 1049.00,
+    "availableQuantity": 0,
+    "expiry": "05/2026",
+    "status": "Out of Stock",
+    "description": "Blood glucose monitoring test strips for Accu-Chek Active glucometer."
+  },
+  {
+    "id": "med-012",
+    "medicineName": "Limcee Vitamin C 500mg Chewable",
+    "brand": "Abbott",
+    "category": "Supplements & Vitamins",
+    "mrp": 25.00,
+    "availableQuantity": 150,
+    "expiry": "06/2027",
+    "status": "Available",
+    "description": "Tasty orange chewable Vitamin C tablets for antioxidant immunity support."
+  },
+  {
+    "id": "med-013",
+    "medicineName": "Shelcal 500mg (Calcium + Vit D3)",
+    "brand": "Torrent Pharma",
+    "category": "Bone & Joint Care",
+    "mrp": 142.00,
+    "availableQuantity": 110,
+    "expiry": "02/2027",
+    "status": "Available",
+    "description": "Essential elemental calcium with Cholecalciferol for bone strength."
+  },
+  {
+    "id": "med-014",
+    "medicineName": "Betadine 10% Ointment 20g",
+    "brand": "Win-Medicare",
+    "category": "Surgical & Wound Care",
+    "mrp": 130.00,
+    "availableQuantity": 75,
+    "expiry": "08/2027",
+    "status": "Available",
+    "description": "Povidone Iodine antiseptic ointment for cuts, abrasions, and wound dressing."
+  },
+  {
+    "id": "med-015",
+    "medicineName": "Himalaya Liv 52 DS Tablets",
+    "brand": "The Himalaya Drug Co.",
+    "category": "Ayurvedic & Herbal",
+    "mrp": 220.00,
+    "availableQuantity": 60,
+    "expiry": "04/2028",
+    "status": "Available",
+    "description": "Ayurvedic hepatoprotective formula for liver wellness and improved appetite."
+  },
+  {
+    "id": "med-016",
+    "medicineName": "Otrivin Oxy Fast Relief Nasal Spray",
+    "brand": "GSK",
+    "category": "Allergy & Respiratory",
+    "mrp": 115.00,
+    "availableQuantity": 5,
+    "expiry": "11/2026",
+    "status": "Limited Stock",
+    "description": "Fast relief from nasal congestion, blocked nose due to cold and allergies."
+  },
+  {
+    "id": "med-017",
+    "medicineName": "Ecosprin 75mg Tablet",
+    "brand": "USV Ltd",
+    "category": "Cardiac & Blood Pressure",
+    "mrp": 10.50,
+    "availableQuantity": 250,
+    "expiry": "01/2028",
+    "status": "Available",
+    "description": "Low-dose aspirin used as antiplatelet therapy for cardiovascular protection."
+  },
+  {
+    "id": "med-018",
+    "medicineName": "Electral Powder 21.8g Sachet",
+    "brand": "FDC Ltd",
+    "category": "OTC Medicines",
+    "mrp": 23.50,
+    "availableQuantity": 300,
+    "expiry": "03/2028",
+    "status": "Available",
+    "description": "WHO-standard Oral Rehydration Salts (ORS) for recovery from dehydration."
+  }
+]
